@@ -1,0 +1,38 @@
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a[5] = {10, 20, 30, 40, 50};
+    int key = 30;
+
+    int low = 0, high = 4;
+    int mid, found = 0;
+
+    while (low <= high)
+    {
+        mid = (low + high) / 2;
+
+        if (a[mid] == key)
+        {
+            found = 1;
+            break;
+        }
+        else if (a[mid] < key)
+        {
+            low = mid + 1;
+        }
+        else
+        {
+            high = mid - 1;
+        }
+    }
+
+    if (found == 1)
+        cout << "Element found at position " << mid + 1;
+    else
+        cout << "Element not found";
+
+    return 0;
+}
