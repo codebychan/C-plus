@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+class Animal {
+	public:
+	void sound( ){
+	cout<<"sound\n";
+	}
+};
+class Dog : public Animal {
+	public:
+	void bark(){
+		cout<<"bark\n";
+	}
+};
+int main(){
+	Dog d;
+	d.sound();
+	d.bark();
+	return 0;
+}

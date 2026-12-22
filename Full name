@@ -1,0 +1,10 @@
+#include <iostream>
+using namespace std;
+#include <string>
+int main(){
+string name;
+cout<<"enter name\n";
+getline(cin, name);
+cout<<"welcome "<<name<<"\n";
+return 0;
+}
